@@ -48,8 +48,8 @@ Network Traffic / PCAP → Zeek → Kafka → PySpark → Data Lake / PostgreSQL
 - [x] Record validation and normalization
 
 ### Upcoming Phases
-- [ ] Phase 3: Dataset Engineering
-- [ ] Phase 4: Kafka Streaming Pipeline
+- [x] Phase 3: Dataset Engineering
+- [x] Phase 4: Kafka Streaming Pipeline
 - [ ] Phase 5: PySpark Data Processing
 - [ ] Phase 6: Data Lake and Warehouse
 - [ ] Phase 7: Machine Learning Engine
