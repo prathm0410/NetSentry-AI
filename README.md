@@ -50,7 +50,7 @@ Network Traffic / PCAP → Zeek → Kafka → PySpark → Data Lake / PostgreSQL
 ### Upcoming Phases
 - [x] Phase 3: Dataset Engineering
 - [x] Phase 4: Kafka Streaming Pipeline
-- [ ] Phase 5: PySpark Data Processing
+- [x] Phase 5: PySpark Data Processing
 - [ ] Phase 6: Data Lake and Warehouse
 - [ ] Phase 7: Machine Learning Engine
 - [ ] Phase 8: Orchestration and Analytics
